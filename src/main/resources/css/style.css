@@ -1,0 +1,84 @@
+/*
+ * 全域樣式 - 設定字體和應用程式背景
+ */
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial", sans-serif;
+    -fx-background-color: #fff8e1; /* 淺黃色背景 */
+}
+/*
+ * GridPane 容器樣式
+ */
+#mainGrid {
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+/*
+ * 標題文字樣式
+ */
+#titleText {
+    -fx-font-size: 24pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ef6c00; /* 橘色字體 */
+    -fx-padding: 0 0 10px 0;
+}
+/*
+ * 標籤樣式
+ */
+.label-default {
+    -fx-font-size: 12pt;
+    -fx-text-fill: #333333;
+    -fx-font-weight: 500;
+}
+/*
+ * 輸入框樣式
+ */
+.text-field-default {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-font-size: 12pt;
+    -fx-padding: 5px;
+}
+.text-field-default:focused {
+    -fx-border-color: #ef6c00; /* 獲取焦點時邊框變橘色 */
+}
+/*
+ * 按鈕樣式
+ */
+#calcButton {
+    -fx-background-color: #ff9800;
+    -fx-text-fill: white;
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+#calcButton:hover {
+    -fx-background-color: #ffb74d;
+}
+/*
+ * 結果文字樣式（預設）
+ */
+#resultText {
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-text-fill: #ef6c00;
+    -fx-padding: 10px 0 0 0;
+}
+/*
+ * 結果文字樣式（計算成功）
+ * 寫成 #resultText.result-normal，才能蓋過上面 #resultText 的顏色
+ */
+#resultText.result-normal {
+    -fx-text-fill: #2e7d32; /* 深綠色 */
+}
+/*
+ * 結果文字樣式（錯誤訊息）
+ */
+#resultText.result-error {
+    -fx-text-fill: #d32f2f; /* 紅色 */
+}
